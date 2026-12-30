@@ -7,7 +7,7 @@ import joblib
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Models folder located at: multi_disease_predictor/models
-MODEL_DIR = os.path.join(BASE_DIR, "models")
+MODEL_DIR = os.path.join(BASE_DIR, "..", "models")
 
 diabetes_model = joblib.load(os.path.join(MODEL_DIR, "diabetes_DecisionTree_tuned.pkl"))
 heart_model    = joblib.load(os.path.join(MODEL_DIR, "heart_CatBoost_tuned.pkl"))
